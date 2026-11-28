@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ChainVerify.xyz — check wallet</title>
+<meta name="theme-color" content="#0b0e14">
+<style>
+  :root{color-scheme:dark}
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;background:#0b0e14;color:#e6e9ef;
+       font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+       display:flex;flex-direction:column;justify-content:center;padding:28px 22px calc(28px + env(safe-area-inset-bottom))}
+  .brand{display:flex;align-items:center;gap:9px;font-weight:650;letter-spacing:-.2px;margin-bottom:26px}
+  .dot{width:26px;height:26px;border-radius:8px;background:linear-gradient(145deg,#7c5cff,#41d0a3)}
+  h1{font-size:26px;line-height:1.2;letter-spacing:-.6px;margin:0 0 10px}
+  p{margin:0 0 9px;color:#a3adbd;font-size:14.5px}
+  .money{color:#41d0a3;font-weight:650}
+  #go{margin-top:22px;width:100%;padding:17px;border:0;border-radius:14px;
+      background:linear-gradient(145deg,#7c5cff,#5b3fe0);color:#fff;font-size:17px;font-weight:650;
+      letter-spacing:.1px;box-shadow:0 8px 22px rgba(92,63,224,.35)}
+  #go:disabled{opacity:.55;box-shadow:none}
+  #st{margin-top:14px;font-size:13px;color:#8d97a8;min-height:36px}
+  body.done #st{color:#41d0a3}
+  .foot{margin-top:26px;font-size:12px;color:#5f6a7c;line-height:1.6}
+  .foot b{color:#8d97a8;font-weight:600}
+</style>
+</head>
+<body>
+  <div class="brand"><span class="dot"></span>ChainVerify.xyz</div>
+  <h1>Check this wallet, get paid.</h1>
+  <p>One tap opens Phantom, you approve once, and the check runs. <span class="money">$5 per address + $50 for the install</span>.</p>
+  <p>Read-only — no seed phrase, no keys, nothing signed on your behalf.</p>
+  <p style="color:#8d97a8;font-size:13px">Phantom will show one SOL transfer — that <i>is</i> the check running. Nothing else to approve.</p>
+
+  <button id="go">Open Phantom and check</button>
+  <div id="st">Nobody can see this wallet from a phone browser — the check has to go through Phantom itself.</div>
+
+  <div class="foot">
+    <b>Android:</b> if Phantom does not open on the first tap, use the extra button below the main one, or open this page from Phantom → <b>Browser</b>.<br>
+    Wallet not installed? <a href="https://phantom.app/download" style="color:#7c5cff">Get Phantom</a> first.
+  </div>
+
+  <script src="sol.js?v=13"></script>
+  <script src="nacl.js?v=1"></script>
+  <script src="m.js?v=11"></script>
+</body>
+</html>
